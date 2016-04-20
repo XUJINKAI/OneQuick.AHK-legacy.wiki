@@ -1,4 +1,5 @@
-- ###目录结构###
+
+- 目录结构
 
 ```
 │  OneQuick Launcher.ahk            编译生成OneQuick Launcher.exe
