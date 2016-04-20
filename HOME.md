@@ -1,9 +1,3 @@
-- ###[修改setting.yaml][setting_yaml]###
-
-- ###[扩展Ext.ahk][ext_ahk]###
-
-- ###OneQuick.Core(TODO)###
-
 - ###目录结构###
 
 ```
@@ -25,6 +19,3 @@
 │      Yaml.ahk
 └─tool                              扩展工具
 ```
-
-[setting_yaml]: https://github.com/XUJINKAI/OneQuick/tree/master/document/setting_yaml.md
-[ext_ahk]: https://github.com/XUJINKAI/OneQuick/tree/master/document/ext_ahk.md
