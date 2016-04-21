@@ -3,21 +3,26 @@
 - 目录结构
 
 ```
-│  OneQuick Launcher.ahk            编译生成OneQuick Launcher.exe
-│  OneQuick Launcher.exe            执行script/OneQuick.ahk
-│  OneQuick.Ext.ahk                 ahk脚本扩展
-│  OneQuick.setting.yaml            配置文件
-├─AHK                               打包autohotkey.exe
-├─data                              程序运行时保存的数据，如剪贴板记录等
+│  OneQuick Launcher.ahk                  编译生成OneQuick Launcher.exe
+│  OneQuick Launcher.exe                  执行script/OneQuick.ahk
+│  OneQuick.Ext.ahk                       ahk脚本扩展
+│  OneQuick.feature.yaml                  功能配置文件
+│  config                                 其他设置
+├─AHK                                     打包autohotkey.exe
+├─data                                    程序运行时保存的数据，如剪贴板记录等
 │      OneQuick.Data.PC-NAME.json
-├─document                          文档
-├─icon                              托盘图标
-├─lang                              语言文件
+├─document                                文档
+├─icon                                    托盘图标
+├─lang                                    语言文件
 ├─script
 │      JSON.ahk
-│      OneQuick.ahk                 入口，加载core，加载ext.ahk，加载setting.yaml
+│      OneQuick.ahk                       入口，加载core，加载ext.ahk
 │      OneQuick.Core.ahk
-│      OneQuick.setting.default.yaml        默认配置
+│      OneQuick.feature.default.yaml      默认功能配置，备份
+│      version.yaml                       版本信息
 │      Yaml.ahk
-└─tool                              扩展工具
+└─tool                                    扩展工具
 ```
+
+* 如果你想关闭或修改OneQuick的某项功能，可以修改**OneQuick.feature.yaml** 文件
+* 如果你想基于OneQuick 扩展自己的功能，可以将自己的代码添加到OneQuick.Ext.ahk 中
