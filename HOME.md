@@ -1,3 +1,4 @@
+- [默认功能列表](https://github.com/XUJINKAI/OneQuick#默认功能)
 
 - 目录结构
 
