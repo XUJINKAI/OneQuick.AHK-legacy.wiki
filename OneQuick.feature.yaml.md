@@ -1,14 +1,10 @@
-在setting.yaml中，你可以快速配置OneQuick而不需写ahk代码。
+在feature.yaml中，你可以快速配置OneQuick而不需写ahk代码。
 
-**注意**： setting.yaml文件中**不可以**出现任何中文字符，即使是中文标点符号；  
-OneQuick会随时读写此文件，所以里边的注释会消失。
+第一次运行时，OneQuick会拷贝*script/OneQuick.feature.default.yaml* 到根目录*OneQuick.feature.yaml*。  
+你可以任意修改*OneQuick.feature.yaml*，如果出现问题，只要删除让程序重新生成即可。
 
-第一次运行时，OneQuick会拷贝*script/OneQuick.setting.default.yaml* 到根目录*OneQuick.setting.yaml*。  
-你可以任意修改*OneQuick.setting.yaml*，如果出现问题，只要将*script/OneQuick.setting.default.yaml*重新覆盖过去即可 (可能需要在退出OneQuick的状态下操作）。
-
-在setting.yaml中，定义了所有OneQuick的功能配置和开关。  
-如将_onequick_.autorun 改为1 即可让OneQuick随系统启动运行。  
-将hotkey.switch 改为1，即可一次性禁用所有hotkey下注册的热键。
+在feature.yaml中，定义了所有OneQuick的功能配置和开关。   
+如将hotkey.switch 改为1，即可一次性禁用所有hotkey下注册的热键。
 
 你可以修改clipboard.browser和clipboard.search配置自己的浏览器选项和快速搜索，可选择的值在相应的default字串中。
 
