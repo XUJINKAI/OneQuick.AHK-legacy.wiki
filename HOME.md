@@ -16,7 +16,7 @@
 ├─script
 │      JSON.ahk
 │      OneQuick.ahk                       入口，加载core，加载ext.ahk，并根据feature.yaml注册相应功能
-│      OneQuick.Core.ahk
+│      OneQuick.Core.ahk                  
 │      OneQuick.feature.default.yaml      默认功能配置，备份
 │      version.yaml                       版本信息
 │      Yaml.ahk
