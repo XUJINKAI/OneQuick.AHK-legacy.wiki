@@ -11,12 +11,11 @@
 ├─AHK                                     打包autohotkey.exe
 ├─data                                    程序运行时保存状态的数据，如剪贴板记录等
 │      OneQuick.Data.PC-NAME.json
-├─document                                文档
 ├─icon                                    托盘图标
 ├─lang                                    语言文件
 ├─script
 │      JSON.ahk
-│      OneQuick.ahk                       入口，加载core，加载ext.ahk
+│      OneQuick.ahk                       入口，加载core，加载ext.ahk，并根据feature.yaml注册相应功能
 │      OneQuick.Core.ahk
 │      OneQuick.feature.default.yaml      默认功能配置，备份
 │      version.yaml                       版本信息
