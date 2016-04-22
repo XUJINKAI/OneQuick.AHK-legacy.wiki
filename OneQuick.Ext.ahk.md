@@ -3,8 +3,7 @@
 
 
 
-class User_PC_NAME
-----------
+### class User_PC_NAME
 第一次运行OneQuick会生成ext文件，并且自动包含一个以计算机名命名的class。
 ```
 class User_PC_NAME
