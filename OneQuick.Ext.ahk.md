@@ -1,5 +1,5 @@
 在OneQuick.Ext.ahk文件中，你可以添加自己的ahk代码。  
-你即可以调用OneQuick已有的函数，也可以定义自己的函数，然后让OneQuick执行。  
+你即可以调用OneQuick已有的函数，也可以定义自己的函数供OneQuick调用。  
 
 
 
