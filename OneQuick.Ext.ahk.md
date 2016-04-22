@@ -1,6 +1,13 @@
 在OneQuick.Ext.ahk文件中，你可以添加自己的ahk代码。  
 你即可以调用OneQuick已有的函数，也可以定义自己的函数供OneQuick调用。  
 
+### 定义额外的快捷键
+OneQuick的功能里不包括快速输入字符串（因为这个用ahk代码本身非常简单）。
+你可以直接在Ext.ahk中写  
+```
+:*:,,a::your_email@a.com
+```
+这样，在任何地方输入`,,a`就会被自动替换成右边的内容了。
 
 
 ### class User_PC_NAME
