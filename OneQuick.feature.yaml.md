@@ -4,7 +4,7 @@
 你可以任意修改*OneQuick.feature.yaml*，如果出现问题，只要删除让程序重新生成即可。
 
 在feature.yaml中，定义了所有OneQuick的功能配置和开关。   
-如将hotkey.switch 改为1，即可一次性禁用所有hotkey下注册的热键。
+如将hotkey.switch 改为0，即可一次性禁用所有hotkey下注册的热键。
 
 你可以修改clipboard.browser和clipboard.search配置自己的浏览器选项和快速搜索，可选择的值在相应的default字串中。
 
